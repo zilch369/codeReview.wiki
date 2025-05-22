@@ -24,16 +24,32 @@ Welcome to the codeReview wiki!
 - **객체지향**
 - 함수형프로그래밍: 선언형, ....
 
-## 클코 정의
+## **클코 정의**
 - 가독성
 - 유지보수성(객체지향 전부 수용)
-- 안전성(계약에 의한 코딩)
+- 안전성(계약에 의한 코딩, 안전한 문법 사용)
 
 
-#클코
-- day1 : 가독성, 안전성
-- day2 : 유지보수
+# 클코
+- day1 : 정의 - 가독성(naiming/추상화), 안전성(계약 프로그래밍), 유지보수
+- day2 : 유지보수(객체지향/예측성/KATA)
 
 ## day1
-- 추상화 : 
-- layer : 
+- 추상화 
+- layer 
+
+## unit test
+- 개발팀 : unit test - regression test, 통합테스트
+  class 단위로 테스트, 메서드 단위로 테스트
+- 품질팀 : balck box...
+- UT왕 xUnit --> JUnit + assertJ + Mockito
+
+## TC
+- 샘플코드 역할
+- 유지보수 필요
+- 한 tc는 한 tc만
+
+##  계약에 의한 프로그래밍 : UT보다 실효성
+- preCondition
+- postcondition
+- 불변성
