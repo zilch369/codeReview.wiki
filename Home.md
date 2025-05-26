@@ -60,5 +60,6 @@ Welcome to the codeReview wiki!
 - 모듈화
 - 의존도(결합도) 
 - 응집도
-- 일반화 generalization: 중복제거
+- 일반화 generalization: 중복제거 <> 확장
 - 다형성
+- 캡슐화
