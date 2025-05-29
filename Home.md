@@ -106,3 +106,14 @@ Welcome to the codeReview wiki!
 - Java Class 구현 
 필드, 메서드, 캡슐화, 추상화, Interface, 모듈간 관계,
 - Side Effect / 예측성 높은 코드 TIP
+
+# OOP
+## SOLID
+- OCP vs DIP
+- 마틴 DIP : 
+    1. 구체적인 클래스 참조 X
+    2. 상속 X
+    3. 
+
+## vedio rental
+- 
