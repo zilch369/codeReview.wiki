@@ -117,3 +117,30 @@ Welcome to the codeReview wiki!
 
 ## vedio rental
 - 
+
+## smell
+- 복잡성 : long method, large class, 추측일반화
+- 구성 : data 뭉치, 긴 파라미터, 원시타입
+- 응집도 SIP : 변경집중, 산탄수술
+- 관계의존성 : 체이닝, 중개자
+
+## 디자인패턴 - 뼈대
+- 자주사용되는설계를일반화하여, 패턴으로정립한것
+- 의사소통 vs 팀원학습
+- 3개그룹 : 생성, 구조, 동작
+- factory method
+- builder (effective java) 체이닝
+- singleton : log출력
+- command
+- 전략
+
+## 29day
+- DIP
+- video rental
+- code smell
+- desing pattern
+
+## 30day
+- kata
+- method refactoring
+- class level refactoring
